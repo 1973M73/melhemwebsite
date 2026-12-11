@@ -116,23 +116,26 @@ main>section.section:nth-of-type(even){background:rgba(10,26,20,.6)}
   "titleAr": "من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد",
   "category": "GRC & Risk",
   "date": "2026-12-11",
-  "pubType": "Working paper",
-  "author": "Melhem Salloum",
-  "version": "1.0",
-  "doi": "10.5281/zenodo.25081467",
+  "pubType": "Independent research paper / Working paper",
+  "author": "Melhem Salloum (sole author)",
+  "doi": "10.5281/zenodo.25083073",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "citation": "Salloum, M. (2026). من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد. Zenodo. https://doi.org/10.5281/zenodo.25081467",
+  "citation": "Salloum, M. (2026). من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد. Zenodo. https://doi.org/10.5281/zenodo.25083073",
   "summary": "This research examines the relationship between legal deterrence and the internalization of integrity in combating corruption. Through a comparative analytical examination of Singapore, Iraq, and Lebanon, it explores the limitations of relying exclusively on legislation, punitive measures, and institutional oversight.\n\nThe study proposes the Integrated Anti-Corruption Model (IACM), a conceptual framework connecting ethical formation, social norms, institutional prevention, legal enforcement, protected civic participation, and timely justice.\n\nIt also introduces the Cumulative Moral Deterrence Hypothesis, examining how the interaction between ethical awareness, societal rejection of corruption, and credible law enforcement may contribute to sustainable integrity.\n\nBoth contributions are presented as conceptual propositions requiring empirical testing and independent validation.",
-  "url": "https://doi.org/10.5281/zenodo.25081467",
-  "linkLabel": "Read / View Publication ↗",
+  "url": "https://doi.org/10.5281/zenodo.25083073",
+  "linkLabel": "Read Research Paper ↗",
   "tags": [
    "legal deterrence",
    "integrity",
    "anti-corruption",
    "IACM",
    "Cumulative Moral Deterrence Hypothesis"
-  ]
+  ],
+  "conceptDoi": "10.5281/zenodo.25081466",
+  "year": 2026,
+  "repository": "Zenodo",
+  "formats": "PDF and DOCX, available through Zenodo"
  },
  {
   "title": "THE GOVERNANCE OF INSTITUTIONAL SILENCE: When Organizations Know the Truth but Their Governance Systems Fail to Respond",
@@ -500,14 +503,18 @@ function paperCard(el,x,meta,date,featured){
  const fact=(k,v)=>{const d=mk("div");d.append(mk("dt",null,k));const dd=mk("dd");if(v instanceof Node)dd.append(v);else dd.textContent=v;d.append(dd);facts.append(d);};
  const lnk=(href,txt)=>{const a=mk("a",null,txt);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;};
  if(x.author)fact("Author",x.author);
- fact("Publication date",pubDate(x));
+ fact(x.year?"Publication year":"Publication date",x.year?String(x.year):pubDate(x));
  if(x.pubType)fact("Type",x.pubType);
  if(x.version)fact("Version",x.version);
- if(x.doi)fact("DOI",lnk("https://doi.org/"+x.doi,"https://doi.org/"+x.doi));
+ if(x.repository)fact("Repository",x.repository);
+ if(x.formats)fact("Formats",x.formats);
+ if(x.doi)fact("Latest version DOI",lnk("https://doi.org/"+x.doi,"https://doi.org/"+x.doi));
+ if(x.conceptDoi)fact("Concept DOI (all versions)",lnk("https://doi.org/"+x.conceptDoi,"https://doi.org/"+x.conceptDoi));
  if(x.license)fact("License",x.licenseUrl?lnk(x.licenseUrl,x.license):x.license);
  const abs=mk("div","abstract");(x.summary||"").split(/\n\s*\n/).forEach(p=>{if(p.trim())abs.append(mk("p",null,p.trim()));});
  const actions=mk("div","actions");
  if(x.url){const a=lnk(x.url,x.linkLabel||"Read / View Publication ↗");a.className="btn primary";actions.append(a);}
+ if(x.doi){const v=lnk("https://doi.org/"+x.doi,"View DOI");v.className="btn secondary";v.setAttribute("aria-label","View DOI "+x.doi);actions.append(v);}
  el.append(meta,date,ar,en,facts,abs,actions);
  if(x.citation){
   const id="cite-"+(x.doi||"x").replace(/[^a-z0-9]/gi,"");
@@ -528,7 +535,7 @@ function render(){
  const filtered=records.filter(x=>(cat==="all"||x.category===cat)&&normalize([x.title,x.titleAr,x.summary,x.category,...(x.tags||[])].join(" ")).includes(q)).sort((a,b)=>(b.sortKey||b.date||"").localeCompare(a.sortKey||a.date||""));
  root.replaceChildren();
  if(!filtered.length){const e=document.createElement("div");e.className="empty";e.textContent="No matching publications found. Try another keyword or category.";root.append(e);return;}
- filtered.forEach((x,i)=>{const el=document.createElement("article");el.className="pub";const featured=i===0&&cat==="all"&&!q;if(featured)el.classList.add("featured");el.dataset.cat=x.category||"";const tag=document.createElement("span");tag.className="tag";tag.textContent=x.category||"Research";const date=document.createElement("div");date.className="date";date.textContent=(featured?"Latest · ":"")+pubDate(x);const title=document.createElement("h3");title.textContent=x.title||"Untitled record";const summary=document.createElement("p");summary.textContent=x.summary||"";const meta=document.createElement("div");meta.className="meta";meta.append(tag);const pt=pubType(x);if(pt){const tb=document.createElement("span");tb.className="tag type";tb.textContent=pt;meta.append(tb);}if(x.titleAr){paperCard(el,x,meta,date,featured);root.append(el);return;}el.append(meta,date,title,summary);if(x.url){const link=document.createElement("a");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=x.linkLabel||"Read publication ↗";el.append(link);}root.append(el);});
+ filtered.forEach((x,i)=>{const el=document.createElement("article");el.className="pub";const featured=i===0&&cat==="all"&&!q;if(featured)el.classList.add("featured");el.dataset.cat=x.category||"";const tag=document.createElement("span");tag.className="tag";tag.textContent=x.category||"Research";const date=document.createElement("div");date.className="date";date.textContent=(featured?"Latest · ":"")+(x.year&&x.titleAr?String(x.year):pubDate(x));const title=document.createElement("h3");title.textContent=x.title||"Untitled record";const summary=document.createElement("p");summary.textContent=x.summary||"";const meta=document.createElement("div");meta.className="meta";meta.append(tag);const pt=pubType(x);if(pt){const tb=document.createElement("span");tb.className="tag type";tb.textContent=pt;meta.append(tb);}if(x.titleAr){paperCard(el,x,meta,date,featured);root.append(el);return;}el.append(meta,date,title,summary);if(x.url){const link=document.createElement("a");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=x.linkLabel||"Read publication ↗";el.append(link);}root.append(el);});
 }
 $("#search").addEventListener("input",render);$("#category").addEventListener("change",()=>{$("#search").value="";render();});$("#reset").addEventListener("click",()=>{$("#search").value="";$("#category").value="all";render();});
 fetch("updates.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Could not load updates.json");return r.json();}).then(data=>{records=Array.isArray(data)?data:(data.items||[]);$("#search").value="";$("#category").value="all";render();}).catch(()=>{try{const fb=JSON.parse(document.getElementById("fallback-data").textContent);if(Array.isArray(fb)&&fb.length){records=fb;$("#search").value="";$("#category").value="all";render();return;}}catch(_){}const root=$("#publications");root.replaceChildren();const e=document.createElement("div");e.className="empty";e.textContent="Publications are temporarily unavailable. Please try again later.";root.append(e);});
