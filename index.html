@@ -19,7 +19,7 @@
 <meta name="google-site-verification" content="WEgzxZNSvi-0HCZ8UiRZgaoVJIWEp3ThYJMBmSORlus">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Melhem Salloum","url":"https://1973m73.github.io/melhemwebsite/","image":"https://1973m73.github.io/melhemwebsite/profile.jpg","jobTitle":"Governance, Risk, Compliance and Ethics Professional","sameAs":["https://www.linkedin.com/in/melhem-s-13a8b0184/","https://github.com/1973M73","https://blinq.me/967rYBA3kJPi?bs=db"],"knowsAbout":["Corporate Governance","Enterprise Risk Management","GRC","AI Governance","Decision Intelligence","Compliance Management","Organizational Ethics","Governance Psychology"]}
 </script>
@@ -53,6 +53,23 @@ main>section.section:nth-of-type(even){background:rgba(10,26,20,.6)}
 .totop{position:fixed;right:18px;bottom:18px;width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;background:rgba(7,19,15,.92);color:var(--gold);text-decoration:none;font-weight:700;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease;z-index:15}.totop.show{opacity:1;visibility:visible}
 @media(max-width:1180px){.navlinks{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 22px;background:#0a1b13;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}
 @media(prefers-reduced-motion:reduce){.tile:hover,.pub:hover,.job:hover,.box:hover,.btn:hover{transform:none}}
+/* research-paper card (RTL/LTR) */
+.pub .ptitle-ar{font:700 24px/1.9 'Noto Naskh Arabic','Amiri','Traditional Arabic',Tahoma,Arial,sans-serif;margin:2px 0 10px;width:100%;text-align:right;color:var(--text)}
+.pub .ptitle-en{font:600 17px/1.45 'Playfair Display',Georgia,serif;margin:0 0 16px;width:100%;text-align:left;color:var(--bright)}
+.pub .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 22px;margin:0 0 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);width:100%}
+.pub .facts div{min-width:0}.pub .facts dt{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0 0 2px}.pub .facts dd{margin:0;font-size:13px;color:var(--text);overflow-wrap:anywhere}
+.pub .facts a{display:inline;margin:0;padding:0;font-size:13px;color:var(--bright);text-decoration:underline;text-underline-offset:3px}
+.pub .abstract p+p{margin-top:10px}
+.pub .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;width:100%}
+.pub .actions a.btn,.pub .actions button.btn{margin:0;padding:12px 19px;font-size:13px;font-family:inherit;cursor:pointer}
+.pub .actions a.btn.primary{color:#092015}.pub .actions a.btn.primary:hover{color:#092015}.pub .actions button.btn{background:none;color:var(--bright)}.pub .actions button.btn:hover{color:var(--gold)}.pub .cite bdi{unicode-bidi:isolate}
+.pub .cite{margin-top:14px;width:100%;border:1px solid var(--line);border-radius:10px;background:#0b1b14;padding:14px 16px}
+.pub .cite[hidden]{display:none}
+.pub .cite p{font-size:13px;color:var(--text);word-break:break-word;text-align:left}
+.pub .cite button{margin-top:10px;background:none;border:1px solid var(--green);border-radius:8px;color:var(--bright);padding:7px 12px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.pub .cite .status{margin-left:10px;font-size:12px;color:var(--gold)}
+@media(max-width:850px){.pub .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pub .facts{grid-template-columns:1fr}.pub .ptitle-ar{font-size:21px}.pub .ptitle-en{font-size:16px}.pub .actions a.btn,.pub .actions button.btn{flex:1 1 100%;justify-content:center;text-align:center}}
 </style>
 </head>
 <body>
@@ -94,6 +111,29 @@ main>section.section:nth-of-type(even){background:rgba(10,26,20,.6)}
 <a class="totop" id="totop" href="#top" aria-label="Back to top">↑</a>
 <script type="application/json" id="fallback-data">
 [
+ {
+  "title": "From Legal Deterrence to the Internalization of Integrity: Toward an Integrated and Sustainable Anti-Corruption Model",
+  "titleAr": "من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد",
+  "category": "GRC & Risk",
+  "date": "2026-12-11",
+  "pubType": "Working paper",
+  "author": "Melhem Salloum",
+  "version": "1.0",
+  "doi": "10.5281/zenodo.25081467",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Salloum, M. (2026). من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد. Zenodo. https://doi.org/10.5281/zenodo.25081467",
+  "summary": "This research examines the relationship between legal deterrence and the internalization of integrity in combating corruption. Through a comparative analytical examination of Singapore, Iraq, and Lebanon, it explores the limitations of relying exclusively on legislation, punitive measures, and institutional oversight.\n\nThe study proposes the Integrated Anti-Corruption Model (IACM), a conceptual framework connecting ethical formation, social norms, institutional prevention, legal enforcement, protected civic participation, and timely justice.\n\nIt also introduces the Cumulative Moral Deterrence Hypothesis, examining how the interaction between ethical awareness, societal rejection of corruption, and credible law enforcement may contribute to sustainable integrity.\n\nBoth contributions are presented as conceptual propositions requiring empirical testing and independent validation.",
+  "url": "https://doi.org/10.5281/zenodo.25081467",
+  "linkLabel": "Read / View Publication ↗",
+  "tags": [
+   "legal deterrence",
+   "integrity",
+   "anti-corruption",
+   "IACM",
+   "Cumulative Moral Deterrence Hypothesis"
+  ]
+ },
  {
   "title": "THE GOVERNANCE OF INSTITUTIONAL SILENCE: When Organizations Know the Truth but Their Governance Systems Fail to Respond",
   "category": "GRC & Risk",
@@ -446,17 +486,49 @@ function pubDate(x){
  return "Publication date unavailable";
 }
 function pubType(x){
+ if(typeof x.pubType==="string"&&x.pubType)return x.pubType;
  const u=typeof x.url==="string"?x.url:"",l=typeof x.linkLabel==="string"?x.linkLabel:"";
  if(/linkedin\.com\/pulse/i.test(u))return "LinkedIn article";if(/linkedin\.com|lnkd\.in/i.test(u))return "LinkedIn post";
  if(/doi\.org|zenodo/i.test(u)){if(/working paper/i.test(l))return "Working paper";if(/research paper/i.test(l))return "Research paper";return "Publication record";}
  return "";
 }
+function paperCard(el,x,meta,date,featured){
+ const mk=(t,c,txt)=>{const n=document.createElement(t);if(c)n.className=c;if(txt!=null)n.textContent=txt;return n;};
+ const ar=mk("h3","ptitle-ar",x.titleAr);ar.lang="ar";ar.dir="rtl";
+ const en=mk("h4","ptitle-en",x.title);en.lang="en";en.dir="ltr";
+ const facts=mk("dl","facts");facts.dir="ltr";
+ const fact=(k,v)=>{const d=mk("div");d.append(mk("dt",null,k));const dd=mk("dd");if(v instanceof Node)dd.append(v);else dd.textContent=v;d.append(dd);facts.append(d);};
+ const lnk=(href,txt)=>{const a=mk("a",null,txt);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;};
+ if(x.author)fact("Author",x.author);
+ fact("Publication date",pubDate(x));
+ if(x.pubType)fact("Type",x.pubType);
+ if(x.version)fact("Version",x.version);
+ if(x.doi)fact("DOI",lnk("https://doi.org/"+x.doi,"https://doi.org/"+x.doi));
+ if(x.license)fact("License",x.licenseUrl?lnk(x.licenseUrl,x.license):x.license);
+ const abs=mk("div","abstract");(x.summary||"").split(/\n\s*\n/).forEach(p=>{if(p.trim())abs.append(mk("p",null,p.trim()));});
+ const actions=mk("div","actions");
+ if(x.url){const a=lnk(x.url,x.linkLabel||"Read / View Publication ↗");a.className="btn primary";actions.append(a);}
+ el.append(meta,date,ar,en,facts,abs,actions);
+ if(x.citation){
+  const id="cite-"+(x.doi||"x").replace(/[^a-z0-9]/gi,"");
+  const cb=mk("button","btn secondary","Cite This Research");cb.type="button";cb.setAttribute("aria-expanded","false");cb.setAttribute("aria-controls",id);
+  const box=mk("div","cite");box.id=id;box.hidden=true;
+  const p=mk("p");p.lang="en";p.dir="ltr";const ci=x.citation.indexOf(x.titleAr);if(ci>-1){p.append(document.createTextNode(x.citation.slice(0,ci)));const b=mk("bdi",null,x.titleAr);b.lang="ar";b.dir="rtl";p.append(b,document.createTextNode(x.citation.slice(ci+x.titleAr.length)));}else{p.textContent=x.citation;}
+  const copy=mk("button",null,"Copy citation");copy.type="button";
+  const st=mk("span","status");st.setAttribute("role","status");
+  copy.addEventListener("click",()=>{const done=ok=>{st.textContent=ok?"Copied":"Select the text above to copy";setTimeout(()=>{st.textContent="";},2500);};
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(x.citation).then(()=>done(true),()=>done(false));}else{try{const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);done(document.execCommand("copy"));}catch(_){done(false);}}});
+  box.append(p,copy,st);
+  cb.addEventListener("click",()=>{const open=box.hidden;box.hidden=!open;cb.setAttribute("aria-expanded",String(open));});
+  actions.append(cb);el.append(box);
+ }
+}
 function render(){
  const q=normalize($("#search").value.trim()),cat=$("#category").value,root=$("#publications");
- const filtered=records.filter(x=>(cat==="all"||x.category===cat)&&normalize([x.title,x.summary,x.category,...(x.tags||[])].join(" ")).includes(q)).sort((a,b)=>(b.sortKey||b.date||"").localeCompare(a.sortKey||a.date||""));
+ const filtered=records.filter(x=>(cat==="all"||x.category===cat)&&normalize([x.title,x.titleAr,x.summary,x.category,...(x.tags||[])].join(" ")).includes(q)).sort((a,b)=>(b.sortKey||b.date||"").localeCompare(a.sortKey||a.date||""));
  root.replaceChildren();
  if(!filtered.length){const e=document.createElement("div");e.className="empty";e.textContent="No matching publications found. Try another keyword or category.";root.append(e);return;}
- filtered.forEach((x,i)=>{const el=document.createElement("article");el.className="pub";const featured=i===0&&cat==="all"&&!q;if(featured)el.classList.add("featured");el.dataset.cat=x.category||"";const tag=document.createElement("span");tag.className="tag";tag.textContent=x.category||"Research";const date=document.createElement("div");date.className="date";date.textContent=(featured?"Latest · ":"")+pubDate(x);const title=document.createElement("h3");title.textContent=x.title||"Untitled record";const summary=document.createElement("p");summary.textContent=x.summary||"";const meta=document.createElement("div");meta.className="meta";meta.append(tag);const pt=pubType(x);if(pt){const tb=document.createElement("span");tb.className="tag type";tb.textContent=pt;meta.append(tb);}el.append(meta,date,title,summary);if(x.url){const link=document.createElement("a");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=x.linkLabel||"Read publication ↗";el.append(link);}root.append(el);});
+ filtered.forEach((x,i)=>{const el=document.createElement("article");el.className="pub";const featured=i===0&&cat==="all"&&!q;if(featured)el.classList.add("featured");el.dataset.cat=x.category||"";const tag=document.createElement("span");tag.className="tag";tag.textContent=x.category||"Research";const date=document.createElement("div");date.className="date";date.textContent=(featured?"Latest · ":"")+pubDate(x);const title=document.createElement("h3");title.textContent=x.title||"Untitled record";const summary=document.createElement("p");summary.textContent=x.summary||"";const meta=document.createElement("div");meta.className="meta";meta.append(tag);const pt=pubType(x);if(pt){const tb=document.createElement("span");tb.className="tag type";tb.textContent=pt;meta.append(tb);}if(x.titleAr){paperCard(el,x,meta,date,featured);root.append(el);return;}el.append(meta,date,title,summary);if(x.url){const link=document.createElement("a");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent=x.linkLabel||"Read publication ↗";el.append(link);}root.append(el);});
 }
 $("#search").addEventListener("input",render);$("#category").addEventListener("change",()=>{$("#search").value="";render();});$("#reset").addEventListener("click",()=>{$("#search").value="";$("#category").value="all";render();});
 fetch("updates.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Could not load updates.json");return r.json();}).then(data=>{records=Array.isArray(data)?data:(data.items||[]);$("#search").value="";$("#category").value="all";render();}).catch(()=>{try{const fb=JSON.parse(document.getElementById("fallback-data").textContent);if(Array.isArray(fb)&&fb.length){records=fb;$("#search").value="";$("#category").value="all";render();return;}}catch(_){}const root=$("#publications");root.replaceChildren();const e=document.createElement("div");e.className="empty";e.textContent="Publications are temporarily unavailable. Please try again later.";root.append(e);});
