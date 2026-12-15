@@ -1,349 +1,409 @@
 [
-  {
-    "title": "From Legal Deterrence to the Internalization of Integrity: Toward an Integrated and Sustainable Anti-Corruption Model",
-    "titleAr": "من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد",
-    "category": "GRC & Risk",
-    "date": "2026-12-11",
-    "pubType": "Independent research paper / Working paper",
-    "author": "Melhem Salloum (sole author)",
-    "doi": "10.5281/zenodo.25083073",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "citation": "Salloum, M. (2026). من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد. Zenodo. https://doi.org/10.5281/zenodo.25083073",
-    "summary": "This research examines the relationship between legal deterrence and the internalization of integrity in combating corruption. Through a comparative analytical examination of Singapore, Iraq, and Lebanon, it explores the limitations of relying exclusively on legislation, punitive measures, and institutional oversight.\n\nThe study proposes the Integrated Anti-Corruption Model (IACM), a conceptual framework connecting ethical formation, social norms, institutional prevention, legal enforcement, protected civic participation, and timely justice.\n\nIt also introduces the Cumulative Moral Deterrence Hypothesis, examining how the interaction between ethical awareness, societal rejection of corruption, and credible law enforcement may contribute to sustainable integrity.\n\nBoth contributions are presented as conceptual propositions requiring empirical testing and independent validation.",
-    "url": "https://doi.org/10.5281/zenodo.25083073",
-    "linkLabel": "Read Research Paper ↗",
-    "tags": [
-      "legal deterrence",
-      "integrity",
-      "anti-corruption",
-      "IACM",
-      "Cumulative Moral Deterrence Hypothesis"
-    ],
-    "conceptDoi": "10.5281/zenodo.25081466",
-    "year": 2026,
-    "repository": "Zenodo",
-    "formats": "PDF and DOCX, available through Zenodo"
-  },
-  {
-    "title": "THE GOVERNANCE OF INSTITUTIONAL SILENCE: When Organizations Know the Truth but Their Governance Systems Fail to Respond",
-    "category": "GRC & Risk",
-    "date": "2026-11-20",
-    "summary": "Examines what happens after a concern has been reported: how governance systems that receive, filter, escalate and respond to information can fail to turn it into accountable action. Identifies five mechanisms of structural silence, draws on Marchand v. Barnhill as a documented legal example, and proposes the Institutional Silence Risk Framework (ISRF), a five-dimension diagnostic assessed on its weakest dimension. Presented as a conceptual framework; its dimensions, indicators and rating method have not been empirically validated.",
-    "url": "https://www.linkedin.com/pulse/governance-institutional-silence-melhem-salloum-pk9tf",
-    "linkLabel": "Read the article on LinkedIn ↗",
-    "tags": [
-      "institutional silence",
-      "ISRF",
-      "board oversight",
-      "accountability",
-      "whistleblowing"
-    ]
-  },
-  {
-    "title": "BEYOND COMPLIANCE: THE ARCHITECTURE OF ETHICAL INSTITUTIONAL CONDUCT",
-    "category": "GRC & Risk",
-    "summary": "Connects regulatory conformity, ethical leadership, risk management and institutional accountability into one integrated governance perspective. Examines how organizations demonstrate genuine integrity through decisions, behaviour and measurable results, rather than only explaining the rules.",
-    "url": "https://lnkd.in/p/dxiiafQJ",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "regulatory conformity",
-      "ethical leadership",
-      "risk management",
-      "institutional accountability",
-      "integrity"
-    ],
-    "sortKey": "2026-11-16z"
-  },
-  {
-    "title": "The Governance of Institutional Memory: Institutional Knowledge, Decision Continuity, and the Prevention of Governance Failure",
-    "category": "GRC & Risk",
-    "date": "2026-11-10",
-    "summary": "Proposes an integrated Institutional Memory Governance (IMG) framework addressing how institutions can preserve their capacity to learn, make informed decisions, maintain continuity and remain accountable when leadership and personnel change. The research goes beyond conventional records management to examine how institutions preserve not only documents, but also the knowledge, context, rationale, experience and lessons behind institutional decisions. It introduces seven interconnected governance dimensions and an initial assessment model, the Institutional Memory Maturity Index (IMMI), with particular relevance to public administration and state-building. Presented as a conceptual and applied governance framework; the proposed model and index require further expert review, empirical validation and field testing.",
-    "url": "https://doi.org/10.5281/zenodo.24111751",
-    "linkLabel": "Open working paper ↗",
-    "tags": [
-      "institutional memory",
-      "governance",
-      "state-building",
-      "decision continuity",
-      "maturity index"
-    ],
-    "sortKey": "2026-11-10z"
-  },
-  {
-    "title": "From Governance Accountability Architecture to Governance Legitimacy — EGIA™ Part 42",
-    "category": "EGIA™",
-    "summary": "A published installment examining why assigned responsibilities, documented decision processes and effective controls do not by themselves establish legitimate grounds for recognizing and accepting governance authority and decisions.",
-    "url": "https://www.linkedin.com/posts/melhem-s-13a8b0184_egia-corporategovernance-governanceintelligence-activity-7525895587225825281-niwr",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "governance legitimacy",
-      "governance accountability",
-      "decision authority"
-    ],
-    "sortKey": "2026-11-10"
-  },
-  {
-    "title": "From Governance Robustness to Governance Assurance Architecture — EGIA™ Part 40",
-    "category": "EGIA™",
-    "date": "2026-11-07",
-    "summary": "A published installment examining how governance robustness is translated into a structured governance assurance architecture.",
-    "url": "https://lnkd.in/p/dTadwkFE",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "governance robustness",
-      "governance assurance",
-      "assurance architecture"
-    ]
-  },
-  {
-    "title": "From Governance Assurance Architecture to Governance Accountability Architecture — EGIA™ Part 41",
-    "category": "EGIA™",
-    "date": "2026-11-06",
-    "summary": "A published installment examining the transition from governance assurance architecture to governance accountability architecture, emphasizing accountability for governance decisions and outcomes.",
-    "url": "https://lnkd.in/p/d68wBCnz",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "governance accountability",
-      "governance assurance",
-      "accountability"
-    ],
-    "sortKey": "2026-11-07z"
-  },
-  {
-    "title": "A National Project to Unify the General Framework for Governance and Risk Management in Lebanon",
-    "category": "GRC & Risk",
-    "date": "2026-10-17",
-    "summary": "A national-level working paper proposing a unified general framework for governance and risk management in Lebanon.",
-    "url": "https://doi.org/10.5281/zenodo.23439328",
-    "linkLabel": "Open working paper ↗",
-    "tags": [
-      "Lebanon",
-      "governance",
-      "risk management",
-      "working paper"
-    ]
-  },
-  {
-    "title": "Ethical Voice in the Age of Artificial Intelligence: When AI Participates in Decision-Making, Who Has the Right to Disagree?",
-    "category": "AI Governance",
-    "date": "2026-10-28",
-    "summary": "Research examining ethical voice, disagreement and accountability when artificial intelligence participates in decision-making.",
-    "url": "https://doi.org/10.5281/zenodo.23736738",
-    "linkLabel": "Open working paper ↗",
-    "tags": [
-      "AI",
-      "ethics",
-      "decision-making",
-      "human oversight"
-    ]
-  },
-  {
-    "title": "Governance Psychology™: A Behavioral Framework for Governance Analysis",
-    "category": "Governance Psychology™",
-    "date": "2026-07-24",
-    "summary": "Research on the psychological and behavioral dimensions of governance.",
-    "url": "https://doi.org/10.5281/zenodo.25124550",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "psychology",
-      "governance",
-      "behavior"
-    ]
-  },
-  {
-    "title": "Governance Risk Control Architecture",
-    "category": "GRC & Risk",
-    "date": "2026-06-19",
-    "summary": "A governance, risk and control architecture research publication.",
-    "url": "https://doi.org/10.5281/zenodo.20761530",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "GRC",
-      "risk",
-      "controls",
-      "architecture"
-    ]
-  },
-  {
-    "title": "The Science of Trust™",
-    "category": "Governance Psychology™",
-    "date": "2026-06-20",
-    "summary": "A research publication focused on trust.",
-    "url": "https://doi.org/10.5281/zenodo.20770874",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "trust",
-      "behavior",
-      "governance"
-    ]
-  },
-  {
-    "title": "GRCA 2.0™",
-    "category": "GRC & Risk",
-    "date": "2026-06-20",
-    "summary": "An updated research publication on the Governance Risk Control Architecture.",
-    "url": "https://doi.org/10.5281/zenodo.20777905",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "GRCA",
-      "governance",
-      "risk",
-      "control"
-    ]
-  },
-  {
-    "title": "Human Capital Risk Lab™",
-    "category": "GRC & Risk",
-    "date": "2026-06-20",
-    "summary": "Research focused on human capital risk.",
-    "url": "https://doi.org/10.5281/zenodo.20771387",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "human capital",
-      "risk",
-      "people"
-    ]
-  },
-  {
-    "title": "From Governance Learning and Adaptation to Governance Resilience — EGIA™ Part 38",
-    "category": "EGIA™",
-    "date": "2026-10-29",
-    "summary": "A published installment in the EGIA™ series, addressing governance resilience.",
-    "url": "https://lnkd.in/p/d3-BJBts",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "governance resilience"
-    ]
-  },
-  {
-    "title": "From Human–AI Decision Assurance to Governance Learning and Adaptation — EGIA™ Part 37",
-    "category": "EGIA™",
-    "date": "2026-10-27",
-    "summary": "A published installment in the EGIA™ series, addressing governance learning and adaptation.",
-    "url": "https://www.linkedin.com/posts/melhem-s-13a8b0184_governanceintelligence-aigovernance-organizationallearning-activity-7520745081340088320-vGy9",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "learning",
-      "adaptation"
-    ]
-  },
-  {
-    "title": "Unified Behavioral-Structural Governance Theory",
-    "category": "Governance Psychology™",
-    "date": "2026-06-21",
-    "summary": "Research connecting behavioral and structural dimensions of governance.",
-    "url": "https://doi.org/10.5281/zenodo.20781756",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "behavioral governance",
-      "structural governance",
-      "theory"
-    ]
-  },
-  {
-    "title": "Enterprise Governance Intelligence Architecture (EGIA): Unifying Performance, Risk, and Control Reporting Logic in Enterprise Governance",
-    "category": "EGIA™",
-    "date": "2026-12-02",
-    "summary": "Addresses the structural separation of Key Performance Indicators (KPIs), Key Risk Indicators (KRIs) and Key Control Indicators (KCIs) in enterprise governance reporting. Rather than three independent measurement tracks, EGIA reads performance, risk exposure and control effectiveness as interdependent expressions of a single governance state, positioned against COSO ERM (2017), ISO 31000:2018 and the OECD Principles of Corporate Governance. Identifies spurious correlation as the principal methodological risk and proposes procedural safeguards. A conceptual proposal requiring empirical pilot testing and independent validation, not a confirmed methodology. Version 6.",
-    "url": "https://doi.org/10.5281/zenodo.24753118",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "EGIA",
-      "framework",
-      "governance intelligence"
-    ]
-  },
-  {
-    "title": "FinTech Governance Intelligence™",
-    "category": "GRC & Risk",
-    "date": "2026-07-09",
-    "summary": "Research on governance intelligence in FinTech.",
-    "url": "https://doi.org/10.5281/zenodo.21273722",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "FinTech",
-      "governance intelligence",
-      "risk"
-    ]
-  },
-  {
-    "title": "Enterprise Governance Intelligence Architecture (EGIA): A Sector Application Paper — FinTech Governance Integration",
-    "category": "EGIA™",
-    "date": "2026-07-04",
-    "summary": "A sector-application companion to the EGIA Core Framework, applying the architecture conceptually to FinTech environments through six intelligence domains: Strategic Performance, Enterprise Risk, Compliance, Control, AI Governance and Decision Intelligence. A conceptual, design-science paper without empirical validation, intended to invite structured critique and pilot testing.",
-    "url": "https://doi.org/10.5281/zenodo.21189171",
-    "linkLabel": "Open working paper ↗",
-    "tags": [
-      "EGIA",
-      "FinTech governance",
-      "decision intelligence",
-      "AI governance",
-      "COSO"
-    ]
-  },
-  {
-    "title": "FROM CRIME ECONOMY TO STATE INTEGRITY: Anti-Narcotics and Anti-Money Laundering as Foundations for Modern State-Building in Lebanon",
-    "category": "GRC & Risk",
-    "date": "2026-09-18",
-    "summary": "Research examining the links between drug trafficking, money laundering, illicit finance, corruption and state integrity in Lebanon. It proposes an integrated governance approach focused on financial intelligence, asset tracing, enforcement, recovery, institutional accountability and state resilience.",
-    "url": "https://doi.org/10.5281/zenodo.22825670",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "Lebanon",
-      "anti-money laundering",
-      "state integrity",
-      "financial intelligence",
-      "state-building"
-    ]
-  },
-  {
-    "title": "Digital Ownership by Design: Native Digital Assets, Tokenization, Digital Rights, Financial Transformation and Governance through EGIA™",
-    "category": "EGIA™",
-    "date": "2026-09-06",
-    "summary": "A conceptual, professional and policy-oriented study of ownership in tokenized and digitally native assets, arguing that technical control does not automatically constitute legal ownership. It proposes a Digital Ownership Maturity Model, readiness gates and a token lifecycle framework, and applies EGIA™ as a governance architecture. It does not constitute legal, financial, investment, tax or regulatory advice, and EGIA™ is not presented as an international standard or certification scheme.",
-    "url": "https://doi.org/10.5281/zenodo.22538417",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "digital ownership",
-      "tokenization",
-      "digital rights",
-      "EGIA",
-      "financial infrastructure"
-    ]
-  },
-  {
-    "title": "Insurance Sales Excellence Framework™",
-    "category": "Governance Psychology™",
-    "date": "2026-06-22",
-    "summary": "A behavioral and governance-based approach to insurance advisory practice, developed within the Governance Psychology™ research domain. It repositions insurance professionals as Behavioral Risk Advisors and introduces the Three Questions Model™, a structured diagnostic for identifying protection gaps. Developed in the Lebanese insurance market and offered as a transferable conceptual model.",
-    "url": "https://doi.org/10.5281/zenodo.20795289",
-    "linkLabel": "Open publication record ↗",
-    "tags": [
-      "insurance advisory",
-      "behavioral risk",
-      "trust",
-      "Governance Psychology",
-      "Lebanon"
-    ]
-  },
-  {
-    "title": "From Governance Resilience to Governance Robustness and Stress Testing — EGIA™ Part 39",
-    "category": "EGIA™",
-    "summary": "A published installment in the EGIA™ series, addressing governance robustness and stress testing.",
-    "url": "https://lnkd.in/p/dnpjePEn",
-    "linkLabel": "Read LinkedIn post ↗",
-    "tags": [
-      "EGIA",
-      "governance robustness",
-      "stress testing"
-    ],
-    "date": "2026-11-06"
-  }
+ {
+  "title": "From Legal Deterrence to the Internalization of Integrity: Toward an Integrated and Sustainable Anti-Corruption Model",
+  "titleAr": "من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد",
+  "category": "GRC & Risk",
+  "date": "2026-12-11",
+  "pubType": "Independent research paper / Working paper",
+  "author": "Melhem Salloum (sole author)",
+  "doi": "10.5281/zenodo.25083073",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Salloum, M. (2026). من الردع القانوني إلى استبطان النزاهة: نحو نموذج متكامل ومستدام لمكافحة الفساد. Zenodo. https://doi.org/10.5281/zenodo.25083073",
+  "summary": "This research examines the relationship between legal deterrence and the internalization of integrity in combating corruption. Through a comparative analytical examination of Singapore, Iraq, and Lebanon, it explores the limitations of relying exclusively on legislation, punitive measures, and institutional oversight.\n\nThe study proposes the Integrated Anti-Corruption Model (IACM), a conceptual framework connecting ethical formation, social norms, institutional prevention, legal enforcement, protected civic participation, and timely justice.\n\nIt also introduces the Cumulative Moral Deterrence Hypothesis, examining how the interaction between ethical awareness, societal rejection of corruption, and credible law enforcement may contribute to sustainable integrity.\n\nBoth contributions are presented as conceptual propositions requiring empirical testing and independent validation.",
+  "url": "https://doi.org/10.5281/zenodo.25083073",
+  "linkLabel": "Read Research Paper ↗",
+  "tags": [
+   "legal deterrence",
+   "integrity",
+   "anti-corruption",
+   "IACM",
+   "Cumulative Moral Deterrence Hypothesis"
+  ],
+  "conceptDoi": "10.5281/zenodo.25081466",
+  "year": 2026,
+  "repository": "Zenodo",
+  "formats": "PDF and DOCX, available through Zenodo"
+ },
+ {
+  "title": "THE GOVERNANCE OF INSTITUTIONAL SILENCE: When Organizations Know the Truth but Their Governance Systems Fail to Respond",
+  "category": "GRC & Risk",
+  "date": "2026-11-20",
+  "summary": "Examines what happens after a concern has been reported: how governance systems that receive, filter, escalate and respond to information can fail to turn it into accountable action. Identifies five mechanisms of structural silence, draws on Marchand v. Barnhill as a documented legal example, and proposes the Institutional Silence Risk Framework (ISRF), a five-dimension diagnostic assessed on its weakest dimension. Presented as a conceptual framework; its dimensions, indicators and rating method have not been empirically validated.",
+  "url": "https://www.linkedin.com/pulse/governance-institutional-silence-melhem-salloum-pk9tf",
+  "linkLabel": "Read the article on LinkedIn ↗",
+  "tags": [
+   "institutional silence",
+   "ISRF",
+   "board oversight",
+   "accountability",
+   "whistleblowing"
+  ],
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "BEYOND COMPLIANCE: THE ARCHITECTURE OF ETHICAL INSTITUTIONAL CONDUCT",
+  "category": "GRC & Risk",
+  "summary": "Connects regulatory conformity, ethical leadership, risk management and institutional accountability into one integrated governance perspective. Examines how organizations demonstrate genuine integrity through decisions, behaviour and measurable results, rather than only explaining the rules.",
+  "url": "https://lnkd.in/p/dxiiafQJ",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "regulatory conformity",
+   "ethical leadership",
+   "risk management",
+   "institutional accountability",
+   "integrity"
+  ],
+  "sortKey": "2026-11-16z",
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "The Governance of Institutional Memory: Institutional Knowledge, Decision Continuity, and the Prevention of Governance Failure",
+  "category": "GRC & Risk",
+  "date": "2026-12-14",
+  "summary": "Proposes an integrated Institutional Memory Governance (IMG) framework addressing how institutions can preserve their capacity to learn, make informed decisions, maintain continuity and remain accountable when leadership and personnel change. The research goes beyond conventional records management to examine how institutions preserve not only documents, but also the knowledge, context, rationale, experience and lessons behind institutional decisions. It introduces seven interconnected governance dimensions and an initial assessment model, the Institutional Memory Maturity Index (IMMI), with particular relevance to public administration and state-building. Presented as a conceptual and applied governance framework; the proposed model and index require further expert review, empirical validation and field testing.",
+  "url": "https://doi.org/10.5281/zenodo.25184719",
+  "linkLabel": "Open working paper ↗",
+  "tags": [
+   "institutional memory",
+   "governance",
+   "state-building",
+   "decision continuity",
+   "maturity index"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.25184719",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "From Governance Accountability Architecture to Governance Legitimacy — EGIA™ Part 42",
+  "category": "EGIA™",
+  "summary": "A published installment examining why assigned responsibilities, documented decision processes and effective controls do not by themselves establish legitimate grounds for recognizing and accepting governance authority and decisions.",
+  "url": "https://www.linkedin.com/posts/melhem-s-13a8b0184_egia-corporategovernance-governanceintelligence-activity-7525895587225825281-niwr",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "governance legitimacy",
+   "governance accountability",
+   "decision authority"
+  ],
+  "sortKey": "2026-11-10",
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "From Governance Robustness to Governance Assurance Architecture — EGIA™ Part 40",
+  "category": "EGIA™",
+  "date": "2026-11-07",
+  "summary": "A published installment examining how governance robustness is translated into a structured governance assurance architecture.",
+  "url": "https://lnkd.in/p/dTadwkFE",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "governance robustness",
+   "governance assurance",
+   "assurance architecture"
+  ],
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "From Governance Assurance Architecture to Governance Accountability Architecture — EGIA™ Part 41",
+  "category": "EGIA™",
+  "date": "2026-11-06",
+  "summary": "A published installment examining the transition from governance assurance architecture to governance accountability architecture, emphasizing accountability for governance decisions and outcomes.",
+  "url": "https://lnkd.in/p/d68wBCnz",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "governance accountability",
+   "governance assurance",
+   "accountability"
+  ],
+  "sortKey": "2026-11-07z",
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "A National Project to Unify the General Framework for Governance and Risk Management in Lebanon",
+  "category": "GRC & Risk",
+  "date": "2026-12-14",
+  "summary": "A national-level working paper proposing a unified general framework for governance and risk management in Lebanon.",
+  "url": "https://doi.org/10.5281/zenodo.25187483",
+  "linkLabel": "Open working paper ↗",
+  "tags": [
+   "Lebanon",
+   "governance",
+   "risk management",
+   "working paper"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.25187483",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "Ethical Voice in the Age of Artificial Intelligence: When AI Participates in Decision-Making, Who Has the Right to Disagree?",
+  "category": "AI Governance",
+  "date": "2026-12-14",
+  "summary": "Research examining ethical voice, disagreement and accountability when artificial intelligence participates in decision-making.",
+  "url": "https://doi.org/10.5281/zenodo.25185550",
+  "linkLabel": "Open working paper ↗",
+  "tags": [
+   "AI",
+   "ethics",
+   "decision-making",
+   "human oversight"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.25185550",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "Governance Psychology™: A Behavioral Framework for Governance Analysis",
+  "category": "Governance Psychology™",
+  "date": "2026-12-12",
+  "summary": "Research on the psychological and behavioral dimensions of governance.",
+  "url": "https://doi.org/10.5281/zenodo.25124550",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "psychology",
+   "governance",
+   "behavior"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.25124550",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "Governance Risk Control Architecture",
+  "category": "GRC & Risk",
+  "date": "2026-06-19",
+  "summary": "A governance, risk and control architecture research publication.",
+  "url": "https://doi.org/10.5281/zenodo.20761530",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "GRC",
+   "risk",
+   "controls",
+   "architecture"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20761530",
+  "repository": "Zenodo",
+  "pubType": "Data paper"
+ },
+ {
+  "title": "The Science of Trust™",
+  "category": "Governance Psychology™",
+  "date": "2026-06-20",
+  "summary": "A research publication focused on trust.",
+  "url": "https://doi.org/10.5281/zenodo.20770874",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "trust",
+   "behavior",
+   "governance"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20770874",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "GRCA 2.0™",
+  "category": "GRC & Risk",
+  "date": "2026-06-20",
+  "summary": "An updated research publication on the Governance Risk Control Architecture.",
+  "url": "https://doi.org/10.5281/zenodo.20777905",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "GRCA",
+   "governance",
+   "risk",
+   "control"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20777905",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "Human Capital Risk Lab™",
+  "category": "GRC & Risk",
+  "date": "2026-06-20",
+  "summary": "Research focused on human capital risk.",
+  "url": "https://doi.org/10.5281/zenodo.20771387",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "human capital",
+   "risk",
+   "people"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20771387",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "From Governance Learning and Adaptation to Governance Resilience — EGIA™ Part 38",
+  "category": "EGIA™",
+  "date": "2026-10-29",
+  "summary": "A published installment in the EGIA™ series, addressing governance resilience.",
+  "url": "https://lnkd.in/p/d3-BJBts",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "governance resilience"
+  ],
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "From Human–AI Decision Assurance to Governance Learning and Adaptation — EGIA™ Part 37",
+  "category": "EGIA™",
+  "date": "2026-10-27",
+  "summary": "A published installment in the EGIA™ series, addressing governance learning and adaptation.",
+  "url": "https://www.linkedin.com/posts/melhem-s-13a8b0184_governanceintelligence-aigovernance-organizationallearning-activity-7520745081340088320-vGy9",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "learning",
+   "adaptation"
+  ],
+  "author": "Melhem Salloum"
+ },
+ {
+  "title": "Unified Behavioral-Structural Governance Theory",
+  "category": "Governance Psychology™",
+  "date": "2026-06-21",
+  "summary": "Research connecting behavioral and structural dimensions of governance.",
+  "url": "https://doi.org/10.5281/zenodo.20781756",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "behavioral governance",
+   "structural governance",
+   "theory"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20781756",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "Enterprise Governance Intelligence Architecture (EGIA): Unifying Performance, Risk, and Control Reporting Logic in Enterprise Governance",
+  "category": "EGIA™",
+  "date": "2026-12-02",
+  "summary": "Addresses the structural separation of Key Performance Indicators (KPIs), Key Risk Indicators (KRIs) and Key Control Indicators (KCIs) in enterprise governance reporting. Rather than three independent measurement tracks, EGIA reads performance, risk exposure and control effectiveness as interdependent expressions of a single governance state, positioned against COSO ERM (2017), ISO 31000:2018 and the OECD Principles of Corporate Governance. Identifies spurious correlation as the principal methodological risk and proposes procedural safeguards. A conceptual proposal requiring empirical pilot testing and independent validation, not a confirmed methodology. Version 6.",
+  "url": "https://doi.org/10.5281/zenodo.24753118",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "EGIA",
+   "framework",
+   "governance intelligence"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.24753118",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "FinTech Governance Intelligence™",
+  "category": "GRC & Risk",
+  "date": "2026-07-09",
+  "summary": "Research on governance intelligence in FinTech.",
+  "url": "https://doi.org/10.5281/zenodo.21273722",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "FinTech",
+   "governance intelligence",
+   "risk"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.21273722",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "Enterprise Governance Intelligence Architecture (EGIA): A Sector Application Paper — FinTech Governance Integration",
+  "category": "EGIA™",
+  "date": "2026-07-04",
+  "summary": "A sector-application companion to the EGIA Core Framework, applying the architecture conceptually to FinTech environments through six intelligence domains: Strategic Performance, Enterprise Risk, Compliance, Control, AI Governance and Decision Intelligence. A conceptual, design-science paper without empirical validation, intended to invite structured critique and pilot testing.",
+  "url": "https://doi.org/10.5281/zenodo.21189171",
+  "linkLabel": "Open working paper ↗",
+  "tags": [
+   "EGIA",
+   "FinTech governance",
+   "decision intelligence",
+   "AI governance",
+   "COSO"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.21189171",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "FROM CRIME ECONOMY TO STATE INTEGRITY: Anti-Narcotics and Anti-Money Laundering as Foundations for Modern State-Building in Lebanon",
+  "category": "GRC & Risk",
+  "date": "2026-12-14",
+  "summary": "Research examining the links between drug trafficking, money laundering, illicit finance, corruption and state integrity in Lebanon. It proposes an integrated governance approach focused on financial intelligence, asset tracing, enforcement, recovery, institutional accountability and state resilience.",
+  "url": "https://doi.org/10.5281/zenodo.25186219",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "Lebanon",
+   "anti-money laundering",
+   "state integrity",
+   "financial intelligence",
+   "state-building"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.25186219",
+  "repository": "Zenodo",
+  "pubType": "Data paper"
+ },
+ {
+  "title": "Digital Ownership by Design: Native Digital Assets, Tokenization, Digital Rights, Financial Transformation and Governance through EGIA™",
+  "category": "EGIA™",
+  "date": "2026-09-06",
+  "summary": "A conceptual, professional and policy-oriented study of ownership in tokenized and digitally native assets, arguing that technical control does not automatically constitute legal ownership. It proposes a Digital Ownership Maturity Model, readiness gates and a token lifecycle framework, and applies EGIA™ as a governance architecture. It does not constitute legal, financial, investment, tax or regulatory advice, and EGIA™ is not presented as an international standard or certification scheme.",
+  "url": "https://doi.org/10.5281/zenodo.22538417",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "digital ownership",
+   "tokenization",
+   "digital rights",
+   "EGIA",
+   "financial infrastructure"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.22538417",
+  "repository": "Zenodo"
+ },
+ {
+  "title": "Insurance Sales Excellence Framework™",
+  "category": "Governance Psychology™",
+  "date": "2026-06-22",
+  "summary": "A behavioral and governance-based approach to insurance advisory practice, developed within the Governance Psychology™ research domain. It repositions insurance professionals as Behavioral Risk Advisors and introduces the Three Questions Model™, a structured diagnostic for identifying protection gaps. Developed in the Lebanese insurance market and offered as a transferable conceptual model.",
+  "url": "https://doi.org/10.5281/zenodo.20795289",
+  "linkLabel": "Open publication record ↗",
+  "tags": [
+   "insurance advisory",
+   "behavioral risk",
+   "trust",
+   "Governance Psychology",
+   "Lebanon"
+  ],
+  "author": "Melhem Salloum",
+  "doi": "10.5281/zenodo.20795289",
+  "repository": "Zenodo",
+  "pubType": "Working paper"
+ },
+ {
+  "title": "From Governance Resilience to Governance Robustness and Stress Testing — EGIA™ Part 39",
+  "category": "EGIA™",
+  "summary": "A published installment in the EGIA™ series, addressing governance robustness and stress testing.",
+  "url": "https://lnkd.in/p/dnpjePEn",
+  "linkLabel": "Read LinkedIn post ↗",
+  "tags": [
+   "EGIA",
+   "governance robustness",
+   "stress testing"
+  ],
+  "date": "2026-11-06",
+  "author": "Melhem Salloum"
+ }
 ]
