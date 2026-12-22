@@ -17,7 +17,7 @@ async function loadResearchLibrary(){
  const searchable=[x.title,x.titleAr,x.summary,x.category,x.doi,x.pubType,x.repository,...(x.tags||[])].join(' ').toLowerCase();
  const frameworkMatch=!activeFramework||({
   'egia':x.category==='EGIA™'||searchable.includes('egia'),
-  'governance-psychology':x.category==='Governance Psychology™'||searchable.includes('governance psychology'),
+ 'governance-psychology':x.category==='Governance Psychology™'||searchable.includes('governance psychology')||searchable.includes('behavioral-structural')||searchable.includes('science of trust')||searchable.includes('insurance sales excellence'),
   'grca':searchable.includes('grca')||searchable.includes('governance risk control architecture'),
   'science-of-trust':searchable.includes('science of trust'),
   'institutional-memory':searchable.includes('institutional memory'),
