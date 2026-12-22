@@ -406,7 +406,7 @@ h2 em{color:#a27d48;font-weight:500}
 
   .publication-heading{display:block;padding:38px 8% 25px}
   .publication-row{margin:0 8%;grid-template-columns:1fr 25px;gap:6px}
-  .pub-type{grid-column:1/-1}
+  .publication-row .pub-type{grid-column:1/-1}
   .publication-foot{margin:20px 8%}
 
   .mentality-section{min-height:700px;background-position:42% center;background-size:cover}
@@ -709,10 +709,7 @@ body{background:var(--cream)}
   .is-ar .scroll-cue{display:none}
 }
 
-/* FINAL MOBILE HERO IMAGE ADJUSTMENT
-   Preserve the complete thinker-and-books image on mobile.
-   Desktop HERO remains unchanged.
-*/
+/* FINAL MOBILE HERO IMAGE ADJUSTMENT */
 
 @media(max-width:680px){
 
@@ -745,6 +742,46 @@ body{background:var(--cream)}
     margin:0;
     padding:360px 7% 85px;
     text-align:right
+  }
+
+}
+
+/* SECTION 7 — MENTALITY MOBILE IMAGE AND CONTENT ADJUSTMENT */
+
+@media(max-width:680px){
+
+  .mentality-section{
+    min-height:auto;
+    height:auto;
+    background-size:100% auto;
+    background-position:center top;
+    background-repeat:no-repeat;
+    background-color:#071d33;
+    align-items:flex-end;
+  }
+
+  .mentality-overlay{
+    background:linear-gradient(
+      0deg,
+      rgba(7,23,39,.98) 0%,
+      rgba(7,23,39,.72) 45%,
+      rgba(7,23,39,.08) 100%
+    );
+  }
+
+  .mentality-content{
+    width:100%;
+    max-width:100%;
+    padding:clamp(280px,78vw,420px) 8% 75px;
+    text-align:left;
+  }
+
+  .is-ar .mentality-content{
+    text-align:right;
+  }
+
+  .mentality-content h2{
+    font-size:44px;
   }
 
 }
