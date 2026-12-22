@@ -334,12 +334,17 @@ async function loadResearchLibrary() {
 
 
     // General Publications navigation resets framework filtering
-    document.querySelectorAll('a[href="#publications"]:not([data-framework])')
-      .forEach(link => {
+document.addEventListener('click', event => {
 
-        link.addEventListener('click', resetFrameworkFilter);
+  const link = event.target.closest?.(
+    'a[href="#publications"]:not([data-framework])'
+  );
 
-      });
+  if (!link) return;
+
+  resetFrameworkFilter();
+
+}, true);
 
 
     // Language switching
