@@ -2,7 +2,7 @@
 async function loadResearchLibrary(){
  const host=document.getElementById('research-library');if(!host)return;
  try{
-  const res=await fetch('assets/research-data.json');if(!res.ok)throw Error('HTTP '+res.status);
+ const res=await fetch('./research-data.json');if(!res.ok)throw Error('HTTP '+res.status);
   const items=await res.json();
   const search=document.getElementById('publication-search'),filter=document.getElementById('publication-filter'),sort=document.getElementById('publication-sort'),count=document.getElementById('publication-count');
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
