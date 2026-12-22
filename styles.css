@@ -5,7 +5,39 @@
 .section-light{background:var(--cream)}.section-dark{background:var(--navy);color:white}.section-kicker{padding:34px 7% 0;color:var(--gold)}.intro-section{padding-bottom:105px}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;padding:45px 12% 0}.overline{color:#a17c43;margin:0 0 17px}.intro-grid h2,.section-heading h2,.publication-heading h2,.contact-grid h2{font:600 clamp(31px,4vw,49px)/1.2 var(--serif);margin:0;color:var(--ink)}h2 em{color:#a27d48;font-weight:500}.intro-copy{font-size:14px;color:#536171}.text-link{display:inline-block;margin-top:13px;color:#8c6939;font-size:12px;font-weight:700;border-bottom:1px solid #c5a46d;padding-bottom:5px}.text-link span{margin-left:10px}.expertise-section{padding-bottom:105px}.section-heading{padding:48px 12% 0}.section-heading h2{color:white}.section-heading h2 em{color:var(--gold)}.section-lead{max-width:560px;color:#b9c4ce;font-size:14px;margin-top:20px}.card-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:45px 7% 0}.feature-card{position:relative;border:1px solid rgba(197,164,109,.32);padding:27px 23px 28px;min-height:230px;background:rgba(255,255,255,.035)}.card-index{position:absolute;right:18px;top:14px;color:#77899a;font-size:10px}.line-icon{font:36px var(--serif);color:var(--gold);margin-bottom:22px}.feature-card h3,.research-card h3,.publication-row h3{font:600 20px var(--serif);margin:0 0 10px}.feature-card p{font-size:12px;color:#b9c4ce;margin:0}.research-section{padding-bottom:105px}.centered{text-align:center;max-width:800px;margin:auto}.centered .section-lead{margin:18px auto 0;color:#66717c}.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:48px 9% 0}.research-card{display:grid;grid-template-columns:130px 1fr;gap:25px;padding:32px;background:#fff;border:1px solid #e7dfd0;box-shadow:0 12px 35px rgba(23,43,64,.05)}.research-symbol{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold);font:600 30px var(--serif);border:4px double var(--gold)}.research-symbol span{font:12px var(--sans);vertical-align:top}.research-symbol.psychology{font-size:58px}.research-card .overline{font-size:9px}.research-card h3{color:var(--ink)}.research-card p:not(.overline){font-size:12px;color:#66717c}.research-note{margin:27px 10% 0;text-align:center;font-size:11px;color:#7c858d;font-style:italic}
 .publications-section{padding-bottom:95px}.publication-heading{display:flex;justify-content:space-between;align-items:end;padding:45px 12% 35px;gap:40px}.publication-heading h2{color:white}.publication-heading h2 em{color:var(--gold)}.publication-heading>p{max-width:350px;color:#b9c4ce;font-size:13px}.publication-row{margin:0 12%;padding:23px 0;border-top:1px solid rgba(255,255,255,.17);display:grid;grid-template-columns:115px 1fr 30px;align-items:center;gap:20px}.pub-type{font-size:9px;letter-spacing:1.5px;color:var(--gold)}.publication-row h3{font-size:17px}.publication-row p{font-size:12px;color:#aebbc7;margin:3px 0 0}.pub-arrow{color:var(--gold);font-size:22px}.publication-foot{margin:25px 12% 0;color:#8999a8;font-size:10px;font-style:italic}
 .mentality-section{min-height:590px;background:url("thinker-hero.png") center 45%/cover no-repeat;position:relative;display:flex;align-items:center;color:white}.mentality-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,23,39,.9),rgba(7,23,39,.68) 55%,rgba(7,23,39,.28))}.mentality-content{position:relative;padding:85px 12%;max-width:800px}.mentality-content .overline{color:var(--gold)}.mentality-content h2{font:600 clamp(40px,5vw,66px)/1.1 var(--serif);margin:18px 0}.mentality-content h2 span{color:var(--gold)}.mentality-content>p:not(.overline){max-width:520px;color:#e0e6eb;font-size:14px}.mentality-content h3{font:600 24px var(--serif);color:var(--gold);letter-spacing:1px}.mentality-motto{font:italic 17px/1.7 var(--serif)!important}
-.contact-section{padding-bottom:100px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;padding:50px 12% 0}.contact-grid>div:last-child{font-size:14px;color:#5b6876}.contact-links{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;margin-top:20px}.contact-links a{padding:12px 0;border-bottom:1px solid #d8cfbf;font-size:12px;font-weight:700;color:var(--ink)}.contact-links span{float:right;color:#a17c43}.site-footer{background:#091b2d;color:#b6c1cb;padding:29px 7%;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:1px}.footer-brand{font:600 15px var(--serif);color:white}.site-footer p{color:var(--gold);font:italic 13px var(--serif);letter-spacing:1px}
+.contact-section{padding-bottom:100px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;padding:50px 12% 0}.contact-grid>div:last-child{font-size:14px;color:#5b6876}..contact-links{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:24px;
+}
+
+.contact-links a{
+  display:block;
+  padding:15px 16px;
+  border:1px solid #d8cfbf;
+  background:rgba(255,255,255,.35);
+  font-size:12px;
+  font-weight:700;
+  color:var(--ink);
+  text-decoration:none;
+  transition:all .25s ease;
+}
+
+.contact-links a:hover{
+  background:#091b2d;
+  border-color:#a17c43;
+  color:#fff;
+}
+
+.contact-links span{
+  float:right;
+  color:#a17c43;
+}
+
+.contact-links a:hover span{
+  color:#d8b875;
+}.site-footer{background:#091b2d;color:#b6c1cb;padding:29px 7%;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:1px}.footer-brand{font:600 15px var(--serif);color:white}.site-footer p{color:var(--gold);font:italic 13px var(--serif);letter-spacing:1px}
 @media(max-width:900px){.main-nav{gap:14px;font-size:10px}.hero-content{margin-left:43%;padding-right:5%}.card-grid{grid-template-columns:repeat(2,1fr)}.research-card{grid-template-columns:85px 1fr;padding:22px}.research-symbol{width:78px;height:78px;font-size:23px}.research-symbol.psychology{font-size:42px}}
 @media(max-width:680px){.site-header{height:70px;padding:0 5%}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#0d2034;padding:18px 6%;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}.nav-contact{border:0;padding-left:0}.hero{height:auto;min-height:760px;background-position:30% center;align-items:flex-end}.hero-shade{background:linear-gradient(0deg,rgba(6,20,35,.96),rgba(6,20,35,.72) 45%,rgba(6,20,35,.08))}.hero-content{margin:0;padding:300px 7% 85px;max-width:none}.hero h1{font-size:47px}.hero-subtitle{font-size:20px}.scroll-cue{display:none}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:25px;padding:35px 8% 0}.section-kicker{padding:28px 8% 0}.section-heading{padding:38px 8% 0}.card-grid{grid-template-columns:1fr;padding:35px 8% 0}.feature-card{min-height:0}.research-grid{grid-template-columns:1fr;padding:35px 7% 0}.research-card{grid-template-columns:70px 1fr;gap:15px;padding:18px}.research-symbol{width:65px;height:65px;font-size:20px}.research-symbol.psychology{font-size:35px}.publication-heading{display:block;padding:38px 8% 25px}.publication-row{margin:0 8%;grid-template-columns:1fr 25px;gap:6px}.pub-type{grid-column:1/-1}.publication-foot{margin:20px 8%}.mentality-section{min-height:650px;background-position:30% center}.mentality-content{padding:75px 8%}.mentality-content h2{font-size:44px}.contact-grid{padding-bottom:70px}.site-footer{flex-direction:column;gap:8px;text-align:center}.site-footer p{margin:3px}}
 
