@@ -753,27 +753,16 @@ body{background:var(--cream)}
   .mentality-section{
     min-height:auto;
     height:auto;
-    background-image:
-      url("thinker-hero.png"),
-      url("thinker-hero.png");
-    background-size:
-      100% auto,
-      cover;
-    background-position:
-      center top,
-      center center;
+    background-image:url("thinker-hero.png");
+    background-size:cover;
+    background-position:center top;
     background-repeat:no-repeat;
-    background-color:#071d33;
+    background-color:transparent;
     align-items:flex-end;
   }
 
   .mentality-overlay{
-    background:linear-gradient(
-      0deg,
-      rgba(7,23,39,.98) 0%,
-      rgba(7,23,39,.72) 45%,
-      rgba(7,23,39,.18) 100%
-    );
+    background:transparent;
   }
 
   .mentality-content{
