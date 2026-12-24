@@ -754,10 +754,10 @@ body{background:var(--cream)}
     min-height:auto;
     height:auto;
     background-image:url("thinker-hero.png");
-    background-size:cover;
+    background-size:100% auto;
     background-position:center top;
     background-repeat:no-repeat;
-    background-color:transparent;
+    background-color:#071d33;
     align-items:flex-end;
   }
 
