@@ -7,4 +7,13 @@
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
  document.addEventListener('ms-language-change',()=>{if(!nav?.classList.contains('open'))closeMenu()});
  const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
+ // Live Asia/Beirut date and time; daylight saving is handled by the time-zone database
+ const dateNode=document.getElementById('clock-date'),timeNode=document.getElementById('clock-time');
+ if(dateNode&&timeNode){
+  const formats={};
+  const format=(locale)=>formats[locale]??={date:new Intl.DateTimeFormat(locale,{timeZone:'Asia/Beirut',day:'2-digit',month:'long',year:'numeric'}),time:new Intl.DateTimeFormat(locale,{timeZone:'Asia/Beirut',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})};
+  const tick=()=>{const now=new Date(),f=format(window.MS_LANG?.()==='ar'?'ar-LB':'en-GB');dateNode.textContent=f.date.format(now);timeNode.textContent=f.time.format(now);setTimeout(tick,1000-Date.now()%1000)};
+  tick();
+  document.addEventListener('ms-language-change',()=>{const now=new Date(),f=format(window.MS_LANG?.()==='ar'?'ar-LB':'en-GB');dateNode.textContent=f.date.format(now);timeNode.textContent=f.time.format(now)});
+ }
 })();
